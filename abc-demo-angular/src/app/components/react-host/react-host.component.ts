@@ -6,7 +6,9 @@ import House from './house-model.react';
 @Component({
   selector: 'app-react-host',
   standalone: true,
-  template: `<div class="p-6 flex justify-center"><div id="react-root"></div></div>`
+  template: `<div class="p-6 flex flex-col justify-center">
+   <h1 class="text-2xl font-bold mt-4">React Component as Element</h1>
+  <div id="react-root"></div></div>`
 })
 export class ReactHostComponent implements AfterViewInit, OnDestroy {
   private root: ReactDOM.Root | null = null;

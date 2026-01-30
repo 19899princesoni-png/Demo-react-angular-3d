@@ -1,10 +1,10 @@
 
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { HeaderComponent } from './components/header/header.component';
-import { FooterComponent } from './components/footer/footer.component';
-import { LeftRailComponent } from './components/left-rail/left-rail.component';
-import { BodyAreaComponent } from './components/body-area/body-area.component';
+import { HeaderComponent } from './components/layout/header/header.component';
+import { FooterComponent } from './components/layout/footer/footer.component';
+import { LeftRailComponent } from './components/layout/left-rail/left-rail.component';
+import { BodyAreaComponent } from './components/layout/body-area/body-area.component';
 
 @Component({
   selector: 'app-root',
